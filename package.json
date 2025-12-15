@@ -1,0 +1,37 @@
+{
+  "name": "discord-bot-mvp",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "init-db": "node src/database/init.js",
+    "deploy-commands": "node src/deploy-commands.js",
+    "seed-payments": "node scripts/seed-payments.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^17.2.3",
+    "better-sqlite3": "^12.5.0",
+    "express": "^4.21.2",
+    "ejs": "^3.1.10",
+    "next": "16.0.10",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "lucide-react": "0.561.0",
+    "tailwind-merge": "3.4.0",
+    "tailwindcss-animate": "1.0.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@types/node": "25.0.2",
+    "typescript": "5.9.3",
+    "tailwindcss": "^4.1.9",
+    "postcss": "8.5.6"
+  }
+}
